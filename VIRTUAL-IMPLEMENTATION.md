@@ -1,8 +1,4 @@
-# Robotics Parts List
-
-This repository contains the parts list and fabrication process details for a robotics project. The materials include acrylic sheets, screws, nuts, and castor wheels, with most components requiring laser cutting.
-
-## 📋 Parts Summary
+## BILL OF MATERIALS
 
 | Sl. No. | Part Name           | Material              | Specification                   | Qty | Fabrication Process |
 |--------:|---------------------|------------------------|----------------------------------|-----|----------------------|
