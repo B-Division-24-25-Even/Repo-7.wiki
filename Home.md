@@ -1,6 +1,8 @@
 # Repo-7
-# Self-Moving Fruit Plucking Bot - Team 7
-Team info:
+
+# Self-Moving Fruit Plucking Bot 
+
+#TEAM INFORMATION:
 
 <table>
   <thead>
