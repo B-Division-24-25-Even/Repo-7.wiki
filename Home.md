@@ -2,7 +2,7 @@
 
 # Self-Moving Fruit Plucking Bot 
 
-#TEAM INFORMATION:
+# TEAM INFORMATION:
 
 <table>
   <thead>
