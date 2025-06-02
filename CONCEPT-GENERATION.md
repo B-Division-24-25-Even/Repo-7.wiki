@@ -33,7 +33,7 @@ This project documents the conceptual design options for a self-moving plucking 
 ## Function Tree
 
 ![Screenshot 2025-05-14 200354](https://github.com/user-attachments/assets/fed964c5-48ee-4aa5-9716-17696f86dff3)
-
+![Screenshot 2025-05-14 202848](https://github.com/user-attachments/assets/d0458cd0-4916-4f18-87e0-eb32c2bb3349)
 
 ## Task 1 - Assign weights to the objectives
 
