@@ -16,3 +16,7 @@
 | 12      | Robo spur arm gear  | Acrylic sheet          | 4mm                              | 3   | Laser cutting        |
 | 13      | —                   | Screws and nuts        | 20x3, 3mm                        | 10  | —                    |
 | 14      | —                   | Screws and nuts        | 45x3, 3mm                        | 7   | —                    |
+
+
+![WhatsApp Image 2025-06-02 at 15 10 25_9fc05cba](https://github.com/user-attachments/assets/71c6ec4c-a52e-4f81-a73a-3d4d28d86ce5)
+
