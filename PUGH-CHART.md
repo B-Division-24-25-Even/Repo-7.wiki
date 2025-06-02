@@ -7,14 +7,24 @@
 | Portability       | 5       | +        | -        | Datum    | +        | -        |
 | Rate of working   | 6       | +        | ++       | Datum    | +        | -        |
 | Cost effective    | 6       | +        | +        | Datum    | -        | -        |
+ 
+DESIGN 1
 
 ![Screenshot 2025-05-14 201931](https://github.com/user-attachments/assets/57ed4a3d-06ca-4a99-ba5f-ed4ca47c223b)
 
+DESIGN 2
+
 ![Screenshot 2025-05-14 201900](https://github.com/user-attachments/assets/4fd2c180-86a6-4a2f-8338-7eb71bb36af1)
+
+DESIGN 3
 
 ![Screenshot 2025-05-14 201832](https://github.com/user-attachments/assets/174b45f9-4b1b-4793-81bf-c0dca1996707)
 
+DESIGN 4
+
 ![Screenshot 2025-05-14 201801](https://github.com/user-attachments/assets/167f7651-4a8e-4192-b8bf-8fcf5f98771c)
+
+DESIGN 5
 
 ![Screenshot 2025-05-14 201738](https://github.com/user-attachments/assets/64c0dd1c-67d9-496a-adc3-93c28e3d3dbb)
 
