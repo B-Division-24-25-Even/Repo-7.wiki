@@ -20,3 +20,7 @@
 
 # FLOW CHART
 ![WhatsApp Image 2025-06-02 at 15 10 25_9fc05cba](https://github.com/user-attachments/assets/71c6ec4c-a52e-4f81-a73a-3d4d28d86ce5)
+
+
+# CIRCUIT DIAGRAM
+![WhatsApp Image 2025-06-08 at 11 47 32_1f4b924f](https://github.com/user-attachments/assets/6f359973-e360-4856-a1ff-90369f9c2f25)
