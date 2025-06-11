@@ -18,7 +18,8 @@ DESIGN 2
 
 DESIGN 3
 
-![Screenshot 2025-05-14 201832](https://github.com/user-attachments/assets/174b45f9-4b1b-4793-81bf-c0dca1996707)
+![WhatsApp Image 2025-06-08 at 13 37 47_9d5e65e4](https://github.com/user-attachments/assets/1476ff2a-7203-4914-a373-8a8c5d11e757)
+
 
 DESIGN 4
 
