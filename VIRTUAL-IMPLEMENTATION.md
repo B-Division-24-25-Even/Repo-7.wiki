@@ -25,10 +25,12 @@
 # CIRCUIT DIAGRAM
 ![WhatsApp Image 2025-06-08 at 11 47 32_1f4b924f](https://github.com/user-attachments/assets/6f359973-e360-4856-a1ff-90369f9c2f25)
 
+# 2 Dimensional Diagram:
+![WhatsApp Image 2025-06-11 at 17 19 03_c50386ce](https://github.com/user-attachments/assets/a2a3f37b-6adc-4f27-aea1-10abdd897c0f)
+
 # 3 Dimensional Diagram
 # Front view:
-![WhatsApp Image 2025-06-11 at 16 21 20_4dc367b6](https://github.com/user-attachments/assets/d399d85c-507f-432c-af2c-f330b7fee213)
-
+![WhatsApp Image 2025-06-11 at 16 21 20_2c524fb8](https://github.com/user-attachments/assets/ac0c6548-2f0b-46ff-88ef-61851f8d1817)
 
 # Side view:
 ![WhatsApp Image 2025-06-11 at 16 21 20_4b3c8a6d](https://github.com/user-attachments/assets/ead731b6-de6c-403b-a4f0-0f8ac3443a80)
