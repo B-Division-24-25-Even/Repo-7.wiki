@@ -2,11 +2,12 @@
 
 # Self-Moving Fruit Plucking Bot 
 # Team Information
-| Sl.no | Name                | Roll no |
-|-------|---------------------|---------|
-| 1     | SHUBHARANI KULKARNI | 253     |
-| 2     | ANOOSHA HOKRANI     | 249     |
-| 3     | CHINMAY B SABARAD   | 242     |
-| 4     | SHASHANK YENDE      | 214     |
-| 5     | PRAMOD INDI         | 215     |
+| S.No | Name                   | ID  |
+|------|------------------------|-----|
+| 1    | SHASHANK RAVI YENDE   | 214 |
+| 2    | PRAMOD INDI            | 215 |
+| 3    | CHINMAY B SABARAD      | 242 |
+| 4    | ANOOSHA HOKRANI        | 249 |
+| 5    | SHUBHARANI KULKARNI    | 253 |
+
 
